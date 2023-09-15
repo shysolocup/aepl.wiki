@@ -56,7 +56,7 @@ let layer = main.Layer();
 console.log(layer.data); // [4, 5, 6]
 console.log(layer.mainData); // [1, 2, 3]
 
-/ creates a new sub
+// creates a new sub
 let sub = new layer.Sub();
 
 console.log(sub.data); // [7, 8, 9]
