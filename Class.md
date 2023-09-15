@@ -35,7 +35,7 @@ console.log(b.parent.data); // [1, 2, 3]
 
 <br>
 
-> ## new TapelClass.Class
+> ## Class.SubClass
 > description: creates a new subclass <br>
 > calls:
 > - Class/class
