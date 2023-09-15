@@ -1,7 +1,7 @@
-Class is the main export from tapel and it's used to make new tapel classes<br>
+Class is the main export from napl and it's used to make new napl classes<br>
 When new classes are created it automatically defines it for you
 ```js
-const { Class } = require('tapel');
+const { Class } = require('napl');
 
 
 // creates a new class named Main
