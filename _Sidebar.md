@@ -1,24 +1,24 @@
-# napl docs
-### [Home](https://github.com/paigeroid/napl/wiki)
+# aepl docs
+### [Home](https://github.com/paigeroid/aepl/wiki)
 
 > ### Introduction
-> [Installation](https://github.com/paigeroid/napl/wiki/Installation)<br>
-> [Classes](https://github.com/paigeroid/napl/wiki/Classes)<br>
-> [parent](https://github.com/paigeroid/napl/wiki/parent)<br>
+> [Installation](https://github.com/paigeroid/aepl/wiki/Installation)<br>
+> [Classes](https://github.com/paigeroid/aepl/wiki/Classes)<br>
+> [parent](https://github.com/paigeroid/aepl/wiki/parent)<br>
 
 <br>
 
 > ### Subclasses
-> [Class](https://github.com/paigeroid/napl/wiki/Class)<br>
-> [Function](https://github.com/paigeroid/napl/wiki/Function)<br>
-> [Property](https://github.com/paigeroid/napl/wiki/Property)<br>
-> [AsyncFunction](https://github.com/paigeroid/napl/wiki/AsyncFunction)<br>
-> [Chore](https://github.com/paigeroid/napl/wiki/Chore)<br>
-> [AsyncChore](https://github.com/paigeroid/napl/wiki/AsyncChore)<br>
+> [Class](https://github.com/paigeroid/aepl/wiki/Class)<br>
+> [Function](https://github.com/paigeroid/aepl/wiki/Function)<br>
+> [Property](https://github.com/paigeroid/aepl/wiki/Property)<br>
+> [AsyncFunction](https://github.com/paigeroid/aepl/wiki/AsyncFunction)<br>
+> [Chore](https://github.com/paigeroid/aepl/wiki/Chore)<br>
+> [AsyncChore](https://github.com/paigeroid/aepl/wiki/AsyncChore)<br>
 
 <br>
 
 > ### Advanced Example
-> [multiple-layers](https://github.com/paigeroid/napl/wiki/multiple-layers)<br>
+> [multiple-layers](https://github.com/paigeroid/aepl/wiki/multiple-layers)<br>
 
 <br>
