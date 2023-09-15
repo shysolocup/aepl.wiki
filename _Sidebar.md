@@ -3,7 +3,7 @@
 
 > ### Introduction
 > [Installation](https://github.com/paigeroid/tapel/wiki/Installation)<br>
-> [Class](https://github.com/paigeroid/tapel/wiki/Class)<br>
+> [Classes](https://github.com/paigeroid/tapel/wiki/Classes)<br>
 > [parent](https://github.com/paigeroid/tapel/wiki/parent)<br>
 
 <br>
