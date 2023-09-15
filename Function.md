@@ -38,13 +38,15 @@ console.log(example.data); // [1, 2, 3, 4]
 >
 > parameters:
 > - name `String`: name of the function
-> - function `Function`: what the function does
+> - value `Any`: what the function does (usually a function but can be a normal value)
 > ```js
 > new Class("Example", class { /* class info */ });
 >
-> new Example.Function("name", function() { /* function info */ });
+> new Example.Function("a", function() { /* function info */ });
+> new Example.Function("b", "value");
 >
 > let example = new Example();
 >
-> example.name();
+> example.a(); // runs whatever's in the function
+> example.b(); // returns "value"
 > ```
