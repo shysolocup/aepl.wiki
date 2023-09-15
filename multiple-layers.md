@@ -1,6 +1,6 @@
 Tapel classes are global letting you create new things using just the class's name
 ```js
-const { Class } = require('tapel');
+const { Class } = require('aepl');
 
 
 // creates a new class named Main
