@@ -15,3 +15,5 @@
 > [Chore](https://github.com/paigeroid/tapel/wiki/Chore)<br>
 > [AsyncFunction](https://github.com/paigeroid/tapel/wiki/AsyncFunction)<br>
 > [AsyncChore](https://github.com/paigeroid/tapel/wiki/AsyncChore)<br>
+
+<br>
