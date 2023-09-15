@@ -28,9 +28,6 @@ console.log(a.data); // [1, 2, 3]
 let b = new B();
 
 console.log(b.data); // [4, 5, 6]
-
-// this gets the data from A because A is the parent class
-console.log(b.parent.data); // [1, 2, 3]
 ```
 
 <br>
