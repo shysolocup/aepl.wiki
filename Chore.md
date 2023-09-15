@@ -1,4 +1,4 @@
-Chores are functions created using strings.<br>
+Chores are functions made from strings.<br>
 These can be beneficial to know for some occasions
 ```js
 const { Class } = require('tapel');
