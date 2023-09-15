@@ -1,6 +1,6 @@
 ```console
-npm i tapel
+npm i napl
 ```
 ```console
-npm i paigeroid/tapel
+npm i paigeroid/napl
 ```
