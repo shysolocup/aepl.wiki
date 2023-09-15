@@ -51,7 +51,7 @@ let main = new Main();
 console.log(main.data); // [1, 2, 3]
 
 // creates a new layer
-let layer = main.Layer();
+let layer = new main.Layer();
 
 console.log(layer.data); // [4, 5, 6]
 console.log(layer.mainData); // [1, 2, 3]
