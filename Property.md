@@ -1,7 +1,7 @@
 Properties are just good old variables inside of classes. <br>
 If you put a function in while creating a property it'll run that function everytime that the value is gotten
 ```js
-const { Class } = require('tapel');
+const { Class } = require('aepl');
 
 
 // creates a new class named Example
