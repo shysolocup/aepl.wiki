@@ -1,7 +1,7 @@
 Async Chores are async functions made from strings.<br>
 These can be beneficial to know for some occasions
 ```js
-const { Class } = require('tapel');
+const { Class } = require('aepl');
 
 
 // creates a new class named Example
