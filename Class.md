@@ -1,6 +1,6 @@
 you can use new x.Class() to create a new sub class
 ```js
-const { Class } = require('tapel');
+const { Class } = require('aepl');
 
 
 // creates a new class named A
