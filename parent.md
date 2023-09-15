@@ -1,7 +1,7 @@
 parent is what you can use in subclasses to get the original classes
 
 ```js
-const { Class } = require('napl');
+const { Class } = require('aepl');
 
 
 // creates a new class called A
