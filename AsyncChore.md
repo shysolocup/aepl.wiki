@@ -22,7 +22,7 @@ new Example.AsyncChore("add", "number", `
 
     await this.sleep(3); // waits for 3 seconds
 
-    return this.data.push(number);
+    this.data.push(number);
     console.log(this.data); // [1, 2, 3, 4]
 `);
 
