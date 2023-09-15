@@ -43,12 +43,14 @@ console.log(b.parent.data); // [1, 2, 3]
 >
 > parameters:
 > - name `String`: name of the subclass
-> - class `Class`: class to create using
+> - value `Any`: class to create using (usually a class but it can also just be a value)
 > ```js
 > new Class("Example", class { /* class info */ });
 >
-> new Example.Class("Sub", class { /* class info */ });
+> new Example.Class("A", class { /* class info */ });
+> new Example.Class("B", "value");
 >
 > let example = new Example();
-> let sub = new example.Sub();
+> let a = new example.A(); // whatever's in the class
+> let b = new example.B(); // returns "value"
 > ```
