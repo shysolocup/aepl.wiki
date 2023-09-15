@@ -17,7 +17,7 @@ new Class("Example", class {
 
 
 // creates a new chore named add using a string with function data
-new Example.AsyncFunction("add", "number", `
+new Example.AsyncChore("add", "number", `
     console.log(this.data); // [1, 2, 3]
 
     await this.sleep(3); // waits for 3 seconds
