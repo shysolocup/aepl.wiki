@@ -37,6 +37,7 @@ console.log(b.data); // [4, 5, 6]
 > calls:
 > - Class/class
 > - SubClass/Subclass/subclass
+> - Sub/sub
 >
 > parameters:
 > - name `String`: name of the subclass
