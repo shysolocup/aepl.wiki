@@ -37,9 +37,11 @@ new Main.SubClass("Event", class {
 	}
 });
 
+
 new Event.Property("list", function() {
 	return this.parent.events;
 });
+
 
 new Main.Function("on", function(name, func) {
 	this.events[name].listen(func);
