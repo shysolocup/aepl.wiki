@@ -9,7 +9,7 @@
 <br>
 
 > ### Subclasses
-> [Class](https://github.com/paigeroid/aepl/wiki/Class)<br>
+> [SubClass](https://github.com/paigeroid/aepl/wiki/SubClass)<br>
 > [Function](https://github.com/paigeroid/aepl/wiki/Function)<br>
 > [Property](https://github.com/paigeroid/aepl/wiki/Property)<br>
 > [AsyncFunction](https://github.com/paigeroid/aepl/wiki/AsyncFunction)<br>
