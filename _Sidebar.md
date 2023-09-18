@@ -18,7 +18,8 @@
 
 <br>
 
-> ### Advanced Example
+> ### Advanced Examples
 > [multiple-layers](https://github.com/paigeroid/aepl/wiki/multiple-layers)<br>
+> [event handler](https://github.com/paigeroid/aepl/wiki/event-handler)<br>
 
 <br>
