@@ -24,6 +24,6 @@ console.log(main.reverse()); // [3, 2, 1]
 
 > ## addFunc()
 > description: adds a new function<br>
-> refs:
+> calls:
 > - addFunc()
 > - addFunction()
