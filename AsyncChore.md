@@ -41,6 +41,7 @@ let example = new Example();
 > description: creates a new async chore <br>
 > calls:
 > - AsyncChore/asyncChore
+> - AChore/aChore
 >
 > parameters:
 > - name `String`: name of the async chore
