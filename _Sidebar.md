@@ -27,6 +27,12 @@
 > [addAsyncFunc()](https://github.com/paigeroid/aepl/wiki/addAsyncFunc())<br>
 > [addChore()](https://github.com/paigeroid/aepl/wiki/addChore())<br>
 > [addAsyncChore()](https://github.com/paigeroid/aepl/wiki/addAsyncChore())<br>
+> [setClass()](https://github.com/paigeroid/aepl/wiki/addClass())<br>
+> [setFunc()](https://github.com/paigeroid/aepl/wiki/addFunc())<br>
+> [setProp()](https://github.com/paigeroid/aepl/wiki/addProp())<br>
+> [setAsyncFunc()](https://github.com/paigeroid/aepl/wiki/addAsyncFunc())<br>
+> [setChore()](https://github.com/paigeroid/aepl/wiki/addChore())<br>
+> [setAsyncChore()](https://github.com/paigeroid/aepl/wiki/addAsyncChore())<br>
 
 <br>
 
