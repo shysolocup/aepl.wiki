@@ -24,6 +24,6 @@ console.log(main.reversed); // [3, 2, 1]
 
 > ## addProp()
 > description: adds a new property<br>
-> refs:
+> calls:
 > - addProp()
 > - addProperty()
