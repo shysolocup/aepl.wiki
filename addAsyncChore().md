@@ -5,6 +5,6 @@ too lazy to do an example for it
 
 > ## addAsyncChore()
 > description: adds a new async chore<br>
-> refs:
+> calls:
 > - addAsyncChore()
 > - addAChore()
