@@ -18,6 +18,17 @@
 
 <br>
 
+> ### Functions
+> [add()](https://github.com/paigeroid/aepl/wiki/add())<br>
+> [addClass()](https://github.com/paigeroid/aepl/wiki/addClass())<br>
+> [addFunc()](https://github.com/paigeroid/aepl/wiki/addFunc())<br>
+> [addProp()](https://github.com/paigeroid/aepl/wiki/addProp())<br>
+> [addAsyncFunc()](https://github.com/paigeroid/aepl/wiki/addAsyncFunc())<br>
+> [addChore()](https://github.com/paigeroid/aepl/wiki/addChore())<br>
+> [addAsyncChore()](https://github.com/paigeroid/aepl/wiki/addAsyncChore())<br>
+
+<br>
+
 > ### Advanced Examples
 > [multiple-layers](https://github.com/paigeroid/aepl/wiki/multiple-layers)<br>
 > [event handler](https://github.com/paigeroid/aepl/wiki/event-handler)<br>
