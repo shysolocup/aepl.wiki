@@ -15,7 +15,7 @@ Main.addSubClass("Layer2", class { /* class info */ });
 
 > ## addClass()
 > description: adds a new subclass <br>
-> refs:
+> calls:
 > - addClass()
 > - addSubClass()/addSubclass()
 > - addSub()
