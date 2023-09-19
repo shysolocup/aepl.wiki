@@ -1,4 +1,4 @@
-addFunc or addFunction adds a new function
+addFunc() and addFunction() adds a new function
 ```js
 const { Class } = require('aepl');
 
@@ -19,6 +19,8 @@ let main = new Main();
 
 console.log(main.reverse()); // [3, 2, 1]
 ```
+
+<br>
 
 > ## addFunc()
 > description: adds a new function<br>
