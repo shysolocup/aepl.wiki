@@ -5,7 +5,7 @@ too lazy to do an example for it
 
 > ## addAsyncFunc()
 > description: adds a new async function<br>
-> refs:
+> calls:
 > - addAsyncFunc()
 > - addAsyncFunction()
 > - addAFunc()
