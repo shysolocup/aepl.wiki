@@ -8,3 +8,5 @@ too lazy to do an example for it
 > calls:
 > - addAsyncChore()
 > - addAChore()
+> - setAsyncChore()
+> - setAChore()
