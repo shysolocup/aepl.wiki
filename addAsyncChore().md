@@ -7,3 +7,4 @@ too lazy to do an example for it
 > description: adds a new async chore<br>
 > refs:
 > - addAsyncChore()
+> - addAChore()
