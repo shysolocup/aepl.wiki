@@ -27,3 +27,5 @@ console.log(main.reversed); // [3, 2, 1]
 > calls:
 > - addProp()
 > - addProperty()
+> - setProp()
+> - setProperty()
