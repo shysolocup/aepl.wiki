@@ -10,3 +10,7 @@ too lazy to do an example for it
 > - addAsyncFunction()
 > - addAFunc()
 > - addAFunction()
+> - setAsyncFunc()
+> - setAsyncFunction()
+> - setAFunc()
+> - setAFunction()
