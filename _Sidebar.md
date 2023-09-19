@@ -5,6 +5,7 @@
 > [Installation](https://github.com/paigeroid/aepl/wiki/Installation)<br>
 > [Classes](https://github.com/paigeroid/aepl/wiki/Classes)<br>
 > [parent](https://github.com/paigeroid/aepl/wiki/parent)<br>
+> [calls](https://github.com/paigeroid/aepl/wiki/calls)<br>
 
 <br>
 
