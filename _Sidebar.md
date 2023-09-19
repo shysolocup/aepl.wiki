@@ -20,7 +20,7 @@
 <br>
 
 > ### Functions
-> [add()](https://github.com/paigeroid/aepl/wiki/add())<br>
+> [addNew()](https://github.com/paigeroid/aepl/wiki/addNew())<br>
 > [addClass()](https://github.com/paigeroid/aepl/wiki/addClass())<br>
 > [addFunc()](https://github.com/paigeroid/aepl/wiki/addFunc())<br>
 > [addProp()](https://github.com/paigeroid/aepl/wiki/addProp())<br>
