@@ -42,6 +42,8 @@ let example = new Example();
 > calls:
 > - AsyncFunction/asyncFunction
 > - AsyncFunc/asyncFunc
+> - AFunction/aFunction
+> - AFunc/aFunc
 >
 > parameters:
 > - name `String`: name of the async function
