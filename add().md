@@ -24,7 +24,7 @@ console.log(main.reversed); // [3, 2, 1]
 
 > ## add()
 > description: adds a new thing<br>
-> refs:
+> calls:
 > - add()
 > - addNew()
 > - new()
