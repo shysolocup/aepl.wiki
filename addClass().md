@@ -19,3 +19,6 @@ Main.addSubClass("Layer2", class { /* class info */ });
 > - addClass()
 > - addSubClass()/addSubclass()
 > - addSub()
+> - setClass()
+> - setSubClass()/setSubclass()
+> > setSub()
