@@ -10,3 +10,5 @@ too lazy to do an example for it
 > - addAChore()
 > - setAsyncChore()
 > - setAChore()
+> - newAsyncChore()
+> - newAChore()
