@@ -22,7 +22,7 @@ console.log(main.reversed); // [3, 2, 1]
 
 <br>
 
-> ## new()
+> ## Class.new()
 > description: adds a new thing<br>
 > calls:
 > - new()
