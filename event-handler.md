@@ -5,7 +5,7 @@ NOTE: this example uses [stews](https://npmjs.com/package/stews).
 
 
 ```js
-const { Class } = require('aepl');
+const Class = require('aepl');
 const { Soup } = require('stews');
 
 
