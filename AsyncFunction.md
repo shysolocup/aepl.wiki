@@ -1,6 +1,6 @@
 AsyncFunction is used to create new functions for your class
 ```js
-const { Class } = require('aepl');
+const Class = require('aepl');
 
 
 // creates a new class named Example
