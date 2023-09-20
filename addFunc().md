@@ -1,6 +1,6 @@
 addFunc() and addFunction() adds a new function
 ```js
-const { Class } = require('aepl');
+const Class = require('aepl');
 
 
 new Class("Main", class {
@@ -22,7 +22,7 @@ console.log(main.reverse()); // [3, 2, 1]
 
 <br>
 
-> ## addFunc()
+> ## Class.addFunc()
 > description: adds a new function<br>
 > calls:
 > - addFunc()
