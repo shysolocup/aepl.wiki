@@ -16,7 +16,7 @@ new Class("Main", class {
 });
 
 
-new Main.SubClass("Event", class {
+Main.new("subclass", "Event", class {
 	constructor(name) {
 		if (!this.parent.events) this.parent.events = new Soup(Object);
 		let events = this.parent.events;
@@ -38,12 +38,12 @@ new Main.SubClass("Event", class {
 });
 
 
-new Event.Property("list", function() {
+Event.new("prop", "list", function() {
 	return this.parent.events;
 });
 
 
-new Main.Function("on", function(name, func) {
+Main.new("function", "on", function(name, func) {
 	this.events[name].listen(func);
 })
 
