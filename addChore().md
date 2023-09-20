@@ -24,3 +24,4 @@ console.log(main.reverse()); // [3, 2, 1]
 > calls:
 > - addChore()
 > - setChore()
+> - newChore()
