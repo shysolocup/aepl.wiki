@@ -1,6 +1,6 @@
 addClass(), addSubClass() and addSub() adds a new subclass
 ```js
-const { Class } = require('aepl');
+const Class = require('aepl');
 
 
 new Class("Main", class { /* class info */ });
