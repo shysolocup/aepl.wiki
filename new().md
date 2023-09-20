@@ -1,6 +1,6 @@
 new() and addNew() can be used to add different things more easily
 ```js
-const { Class } = require('aepl');
+const Class = require('aepl');
 const { Soup } = require('stews');
 
 new Class("Main", class {
