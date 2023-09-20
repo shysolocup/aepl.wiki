@@ -19,7 +19,11 @@ Class.newProp(name, value);
 ```
 
 
-<br><br>
+<br>
+
+---
+
+<br>
 
 
 ```js
