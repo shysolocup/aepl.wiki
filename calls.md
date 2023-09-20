@@ -1,4 +1,4 @@
-calls or refs are different names for the classes and functions mostly for simplicity and variety<br>
+calls or refs are different names for the classes and functions mostly for simplicity and variety<br><br>
 if you prefer your code being shorter but slightly less understandable there are shortened versions<br>
 if you prefer your code being longer but easier to understand then there are full versions<br>
 if you prefer lowercase then there are also lowercase versions<br><br>
