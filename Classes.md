@@ -1,7 +1,7 @@
-Class is the main export from aepl and it's used to make new aepl classes<br>
+Class is the export from aepl and it's used to make new aepl classes<br>
 When new classes are created it automatically defines it for you
 ```js
-const { Class } = require('aepl');
+const Class = require('aepl');
 
 
 // creates a new class named Main
