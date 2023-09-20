@@ -20,6 +20,7 @@
 <br>
 
 > ### Functions
+> [init()](https://github.com/paigeroid/aepl/wiki/init())<br>
 > [new()](https://github.com/paigeroid/aepl/wiki/new())<br>
 > [addClass()](https://github.com/paigeroid/aepl/wiki/addClass())<br>
 > [addFunc()](https://github.com/paigeroid/aepl/wiki/addFunc())<br>
@@ -27,7 +28,6 @@
 > [addAsyncFunc()](https://github.com/paigeroid/aepl/wiki/addAsyncFunc())<br>
 > [addChore()](https://github.com/paigeroid/aepl/wiki/addChore())<br>
 > [addAsyncChore()](https://github.com/paigeroid/aepl/wiki/addAsyncChore())<br>
-> [init()](https://github.com/paigeroid/aepl/wiki/init())<br>
 
 <br>
 
