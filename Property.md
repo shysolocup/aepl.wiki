@@ -1,7 +1,8 @@
 Properties are just good old variables inside of classes. <br>
 If you put a function in while creating a property it'll run that function everytime that the value is gotten
+They can be set by overwriting them with a new value or by using Class.setProp()
 ```js
-const { Class } = require('aepl');
+const Class = require('aepl');
 
 
 // creates a new class named Example
