@@ -1,6 +1,6 @@
 addProp() and addProperty() adds a new property
 ```js
-const { Class } = require('aepl');
+const Class = require('aepl');
 
 
 new Class("Main", class {
@@ -22,7 +22,7 @@ console.log(main.reversed); // [3, 2, 1]
 
 <br>
 
-> ## addProp()
+> ## Class.addProp()
 > description: adds a new property<br>
 > calls:
 > - addProp()
