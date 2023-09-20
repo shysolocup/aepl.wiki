@@ -14,3 +14,7 @@ too lazy to do an example for it
 > - setAsyncFunction()
 > - setAFunc()
 > - setAFunction()
+> - newAsyncFunc()
+> - newAsyncFunction()
+> - newAFunc()
+> - newAFunction()
