@@ -13,7 +13,7 @@ Main.addSubClass("Layer2", class { /* class info */ });
 
 <br>
 
-> ## addClass()
+> ## Class.addClass()
 > description: adds a new subclass <br>
 > calls:
 > - addClass()
