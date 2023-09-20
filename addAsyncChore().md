@@ -3,7 +3,7 @@ too lazy to do an example for it
 
 <br>
 
-> ## addAsyncChore()
+> ## Class.addAsyncChore()
 > description: adds a new async chore<br>
 > calls:
 > - addAsyncChore()
