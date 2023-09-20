@@ -3,7 +3,7 @@ too lazy to do an example for it
 
 <br>
 
-> ## addAsyncFunc()
+> ## Class.addAsyncFunc()
 > description: adds a new async function<br>
 > calls:
 > - addAsyncFunc()
