@@ -1,4 +1,4 @@
-parent is what you can use in subclasses to get the original classes
+parent is used in subclasses to get elements from the original class
 
 ```js
 const Class = require('aepl');
