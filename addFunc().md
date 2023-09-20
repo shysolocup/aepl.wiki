@@ -29,3 +29,5 @@ console.log(main.reverse()); // [3, 2, 1]
 > - addFunction()
 > - setFunc()
 > - setFunction()
+> - newFunc()
+> - newFunction()
