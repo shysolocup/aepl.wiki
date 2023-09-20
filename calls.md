@@ -11,6 +11,18 @@ all of the functions have three main calls:
 <br>
 
 ```js
+Class.addProp(name, value);
+
+Class.setProp(name, value);
+
+Class.newProp(name, value);
+```
+
+
+<br><br>
+
+
+```js
 // shorter
 new Main.Func(); // upper
 new Main.func(); // lower
