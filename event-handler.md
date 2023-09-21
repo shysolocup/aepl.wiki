@@ -1,6 +1,6 @@
 NOTE: this example uses [stews](https://github.com/paigeroid/stews)
 
-<br><br>
+<br>
 
 
 ```js
