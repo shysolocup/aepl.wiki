@@ -1,59 +1,44 @@
-NOTE: this example uses [stews](https://npmjs.com/package/stews).
-
-
-<br>
-
-
 ```js
 const Class = require('aepl');
-const { Soup } = require('stews');
-
 
 new Class("Main", class {
-	constructor() {
-		this.data = [1, 2, 3];
-	}
+    constructor() {
+        this.events = {};
+    }
+});
+
+Main.new("func", "on", function(name, func) {
+    this.events[name].listen(func);
 });
 
 
 Main.new("subclass", "Event", class {
-	constructor(name) {
-		if (!this.parent.events) this.parent.events = new Soup(Object);
-		let events = this.parent.events;
-		this.listeners = new Soup();
-		this.name = name;
-
-		events.push(name, this);
-
-		return this;
-	}
-
-	fire(/**/) {
-		this.listeners.forEach( (l) => { l( ...Array.from(arguments) )});
-	}
-
-	listen(func) {
-		this.listeners.push(func);
-	}
+    constructor(name) {
+        this.name = name;
+        this.listeners = [];
+        this.parent.events[name] = this;
+    }
 });
 
-
-Event.new("prop", "list", function() {
-	return this.parent.events;
+Event.new("func", "listen", function(func) {
+    this.listeners.push(func);
 });
 
-
-Main.new("function", "on", function(name, func) {
-	this.events[name].listen(func);
-})
+Event.new("func", "fire", function() {
+    this.listeners.forEach( (f) => {
+        f(...Array.from(arguments));
+    });
+});
 
 
 let main = new Main();
-let event = new main.Event("a");
+let event = new main.Event("test");
 
-main.on("a", (a, b) => {
-	console.log(a, b); // arg1 arg2
+
+main.on("test", function(a, b) {
+    console.log(a, b);
 });
 
-event.fire("arg1", "arg2");
+
+event.fire("a", "b"); // a b
 ```
