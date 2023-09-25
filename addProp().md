@@ -31,3 +31,6 @@ console.log(main.reversed); // [3, 2, 1]
 > - setProperty()
 > - newProp()
 > - newProperty()
+> - addP()
+> - setP()
+> - newP()
