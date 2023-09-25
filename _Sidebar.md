@@ -32,6 +32,7 @@
 <br>
 
 > ### Advanced Examples
+> [compact](https://github.com/paigeroid/aepl/wiki/compact)<br>
 > [multiple-layers](https://github.com/paigeroid/aepl/wiki/multiple-layers)<br>
 > [event handler](https://github.com/paigeroid/aepl/wiki/event-handler)<br>
 
