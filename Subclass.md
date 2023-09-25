@@ -32,7 +32,7 @@ console.log(b.data); // [4, 5, 6]
 
 <br>
 
-> ## Class.SubClass
+> ## Class.Subclass
 > description: creates a new subclass <br>
 > calls:
 > - Class/class
