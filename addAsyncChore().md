@@ -12,3 +12,6 @@ too lazy to do an example for it
 > - setAChore()
 > - newAsyncChore()
 > - newAChore()
+> - addACh()
+> - setACh()
+> - newACh()
