@@ -1,4 +1,4 @@
-you can use new x.Class(), new x.SubClass(), or new x.Sub() to create a new sub class
+you can use new x.Class(), new x.Subclass(), new x.SubClass(), or new x.Sub() to create a new sub class
 ```js
 const Class = require('aepl');
 
