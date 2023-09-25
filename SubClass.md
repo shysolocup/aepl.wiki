@@ -49,6 +49,7 @@ console.log(b.data); // [4, 5, 6]
 > new Example.Class("B", "value");
 >
 > let example = new Example();
+>
 > let a = new example.A(); // whatever's in the class
 > let b = new example.B(); // returns "value"
 > ```
