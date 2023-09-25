@@ -18,3 +18,6 @@ too lazy to do an example for it
 > - newAsyncFunction()
 > - newAFunc()
 > - newAFunction()
+> - addAF()
+> - setAF()
+> - newAF()
