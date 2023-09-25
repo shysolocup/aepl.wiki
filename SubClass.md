@@ -25,7 +25,7 @@ let a = new A();
 console.log(a.data); // [1, 2, 3]
 
 // creates a new instance of B
-let b = new B();
+let b = new a.B();
 
 console.log(b.data); // [4, 5, 6]
 ```
