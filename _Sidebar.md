@@ -1,4 +1,4 @@
-# aepl docs
+# aepl docs  🍎 
 ### [Home](https://github.com/paigeroid/aepl/wiki)
 
 > ### Introduction
