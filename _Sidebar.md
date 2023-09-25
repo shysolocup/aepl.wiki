@@ -9,16 +9,6 @@
 
 <br>
 
-> ### Subclasses
-> [SubClass](https://github.com/paigeroid/aepl/wiki/SubClass)<br>
-> [Function](https://github.com/paigeroid/aepl/wiki/Function)<br>
-> [Property](https://github.com/paigeroid/aepl/wiki/Property)<br>
-> [AsyncFunction](https://github.com/paigeroid/aepl/wiki/AsyncFunction)<br>
-> [Chore](https://github.com/paigeroid/aepl/wiki/Chore)<br>
-> [AsyncChore](https://github.com/paigeroid/aepl/wiki/AsyncChore)<br>
-
-<br>
-
 > ### Functions
 > [init()](https://github.com/paigeroid/aepl/wiki/init())<br>
 > [new()](https://github.com/paigeroid/aepl/wiki/new())<br>
@@ -28,6 +18,16 @@
 > [addAsyncFunc()](https://github.com/paigeroid/aepl/wiki/addAsyncFunc())<br>
 > [addChore()](https://github.com/paigeroid/aepl/wiki/addChore())<br>
 > [addAsyncChore()](https://github.com/paigeroid/aepl/wiki/addAsyncChore())<br>
+
+<br>
+
+> ### Classes
+> [Subclass](https://github.com/paigeroid/aepl/wiki/Subclass)<br>
+> [Function](https://github.com/paigeroid/aepl/wiki/Function)<br>
+> [Property](https://github.com/paigeroid/aepl/wiki/Property)<br>
+> [AsyncFunction](https://github.com/paigeroid/aepl/wiki/AsyncFunction)<br>
+> [Chore](https://github.com/paigeroid/aepl/wiki/Chore)<br>
+> [AsyncChore](https://github.com/paigeroid/aepl/wiki/AsyncChore)<br>
 
 <br>
 
