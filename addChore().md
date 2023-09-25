@@ -25,3 +25,6 @@ console.log(main.reverse()); // [3, 2, 1]
 > - addChore()
 > - setChore()
 > - newChore()
+> - addCh()
+> - setCh()
+> - newCh()
