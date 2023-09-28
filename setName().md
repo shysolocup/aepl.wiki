@@ -34,3 +34,7 @@ console.log(b.test); // [3, 2, 1]
 > parameters: 
 > - name `String`: name to set to
 > - ?autodefine `Boolean`: if it should automatically define as the new name
+> 
+> refs:
+> - setName()
+> - setN()
