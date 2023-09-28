@@ -37,5 +37,6 @@
 > [compact](https://github.com/paigeroid/aepl/wiki/compact)<br>
 > [multiple-layers](https://github.com/paigeroid/aepl/wiki/multiple-layers)<br>
 > [event handler](https://github.com/paigeroid/aepl/wiki/event-handler)<br>
+> [alternate names](https://github.com/paigeroid/aepl/wiki/alternate-names)<br>
 
 <br>
