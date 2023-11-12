@@ -2,5 +2,5 @@
 npm i aepl
 ```
 ```console
-npm i paigeroid/aepl
+npm i paishee/aepl
 ```
