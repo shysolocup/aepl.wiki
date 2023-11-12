@@ -18,6 +18,11 @@
 > [addProp()](https://github.com/paigeroid/aepl/wiki/addProp())<br>
 > [addChore()](https://github.com/paigeroid/aepl/wiki/addChore())<br>
 > [addAsyncChore()](https://github.com/paigeroid/aepl/wiki/addAsyncChore())<br>
+> [addPreClass()](https://github.com/paigeroid/aepl/wiki/addPreClass())<br>
+> [addPreFunc()](https://github.com/paigeroid/aepl/wiki/addPreFunc())<br>
+> [addPreProp()](https://github.com/paigeroid/aepl/wiki/addPreProp())<br>
+> [addPreChore()](https://github.com/paigeroid/aepl/wiki/addPreChore())<br>
+> [addPreAChore()](https://github.com/paigeroid/aepl/wiki/addPreAChore())<br>
 > [setName()](https://github.com/paigeroid/aepl/wiki/setName())<br>
 
 <br>
@@ -28,6 +33,11 @@
 > [Property](https://github.com/paigeroid/aepl/wiki/Property)<br>
 > [Chore](https://github.com/paigeroid/aepl/wiki/Chore)<br>
 > [AsyncChore](https://github.com/paigeroid/aepl/wiki/AsyncChore)<br>
+> [Preclass](https://github.com/paigeroid/aepl/wiki/Preclass)<br>
+> [PreFunction](https://github.com/paigeroid/aepl/wiki/PreFunction)<br>
+> [PreProperty](https://github.com/paigeroid/aepl/wiki/PreProperty)<br>
+> [PreChore](https://github.com/paigeroid/aepl/wiki/PreChore)<br>
+> [PreAsyncChore](https://github.com/paigeroid/aepl/wiki/PreAsyncChore)<br>
 
 <br>
 
