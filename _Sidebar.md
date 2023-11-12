@@ -24,6 +24,7 @@
 > [addPreChore()](https://github.com/paigeroid/aepl/wiki/addPreChore())<br>
 > [addPreAChore()](https://github.com/paigeroid/aepl/wiki/addPreAChore())<br>
 > [setName()](https://github.com/paigeroid/aepl/wiki/setName())<br>
+> [setInspect()](https://github.com/paigeroid/aepl/wiki/setInspect())<br>
 
 <br>
 
